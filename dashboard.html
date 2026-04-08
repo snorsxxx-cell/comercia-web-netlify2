@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de clientes | Comercia POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <header class="dashboard-header">
+      <div class="container dashboard-header-inner">
+        <a href="/" class="brand">
+          <div class="brand-logo-wrap">
+            <img src="assets/icons/logo.png" alt="Logo Comercia POS" class="brand-logo" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">COMERCIA POS</span>
+            <span class="brand-subtitle">Panel privado del cliente</span>
+          </div>
+        </a>
+        <button class="btn btn-secondary" type="button" id="logoutBtn">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <main class="dashboard-main">
+      <div class="container dashboard-grid">
+        <aside class="dashboard-card">
+          <span class="section-tag">Cuenta</span>
+          <h2>Resumen del cliente</h2>
+          <div class="dashboard-meta" id="accountSummary"></div>
+        </aside>
+
+        <section class="dashboard-card">
+          <span class="section-tag">Respaldos</span>
+          <h2>Subir base de datos</h2>
+          <p>Sube tu respaldo .db, .sqlite o .bak para conservarlo dentro de tu cuenta.</p>
+
+          <form id="backupForm" class="upload-box">
+            <div class="form-grid single-column-grid">
+              <div class="form-group full">
+                <label for="backupFile">Archivo de respaldo</label>
+                <input type="file" id="backupFile" name="backup" accept=".db,.sqlite,.bak,.sqlite3" required />
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Subir respaldo</button>
+            </div>
+          </form>
+
+          <div class="auth-status" id="dashboardStatus"></div>
+
+          <div class="file-list" id="backupList"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

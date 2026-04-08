@@ -1,0 +1,17 @@
+{
+  "name": "comercia-pos-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Sitio listo para Netlify'"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^9.0.6",
+    "@netlify/functions": "^4.2.6"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

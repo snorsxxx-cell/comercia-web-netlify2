@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comercia POS | Sistema Punto de Venta Profesional</title>
+  <meta
+    name="description"
+    content="Comercia POS es un sistema punto de venta moderno, rápido y confiable para negocios que buscan control total de ventas, inventario y caja."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="site-wrapper">
+    <header class="header" id="inicio">
+      <div class="container nav-container">
+        <a href="#inicio" class="brand">
+          <div class="brand-logo-wrap">
+            <img src="assets/icons/logo.png" alt="Logo Comercia POS" class="brand-logo" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">COMERCIA POS</span>
+            <span class="brand-subtitle">Punto de venta profesional</span>
+          </div>
+        </a>
+
+        <nav class="nav" id="navMenu">
+          <a href="#que-es">Qué es</a>
+          <a href="#caracteristicas">Características</a>
+          <a href="#planes">Planes</a>
+          <a href="#pagos">Pagos</a>
+          <a href="#instalacion">Instalación</a>
+          <a href="#facebook">Comunidad</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="btn btn-secondary open-login-modal" type="button">Iniciar sesión</button>
+          <button class="btn btn-secondary open-buy-modal" type="button">Comprar ahora</button>
+          <button class="btn btn-primary open-register-modal" type="button">Descargar prueba</button>
+          <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <span class="eyebrow">Software profesional para negocios reales</span>
+            <h1>Vende más rápido. Controla mejor. Opera con orden con <span>Comercia POS</span></h1>
+            <p class="hero-text">
+              Comercia POS es un sistema punto de venta moderno, rápido y confiable, diseñado para negocios
+              que necesitan controlar ventas, inventario, caja y operación diaria con una interfaz clara,
+              profesional y optimizada para Windows.
+            </p>
+
+            <div class="hero-actions">
+              <button class="btn btn-primary open-register-modal" type="button">Probar 30 días gratis</button>
+              <button class="btn btn-secondary open-buy-modal" type="button">Registrar compra</button>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-card">
+                <strong>100% local</strong>
+                <span>Funciona sin internet</span>
+              </div>
+              <div class="stat-card">
+                <strong>Multi-caja</strong>
+                <span>Servidor + red local</span>
+              </div>
+              <div class="stat-card">
+                <strong>Control total</strong>
+                <span>Ventas, caja e inventario</span>
+              </div>
+            </div>
+
+            <div class="hero-proof">
+              <span>Prueba gratis</span>
+              <span>Licencia profesional</span>
+              <span>Activación oficial</span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="mockup-card comercia-shape-mockup">
+              <div class="mockup-topbar">
+                <span></span><span></span><span></span>
+              </div>
+
+              <div class="comercia-abstract-screen">
+                <div class="abstract-topbar">
+                  <div class="abstract-brand-group">
+                    <div class="abstract-logo-box">
+                      <img src="assets/icons/logo.png" alt="Comercia POS" />
+                    </div>
+                    <div class="abstract-brand-lines">
+                      <div class="line brand-line-lg"></div>
+                      <div class="line brand-line-sm"></div>
+                    </div>
+                  </div>
+                  <div class="abstract-top-actions">
+                    <div class="top-pill"></div>
+                    <div class="top-exit"></div>
+                  </div>
+                </div>
+
+                <div class="abstract-body">
+                  <div class="abstract-client-card">
+                    <div class="client-row-top">
+                      <div class="client-label"></div>
+                      <div class="client-pill"></div>
+                      <div class="client-status"></div>
+                    </div>
+                    <div class="client-session-bar"></div>
+                  </div>
+
+                  <div class="abstract-scan-card">
+                    <div class="scan-label-block"></div>
+                    <div class="scan-input-block"></div>
+                    <div class="scan-button-block"></div>
+                  </div>
+
+                  <div class="abstract-main-grid">
+                    <div class="abstract-table-panel">
+                      <div class="table-tabs">
+                        <div class="tab-shape active"></div>
+                        <div class="tab-shape plus"></div>
+                      </div>
+                      <div class="table-box">
+                        <div class="table-header-shape"></div>
+                        <div class="table-body-shape"></div>
+                      </div>
+                    </div>
+
+                    <div class="abstract-actions-panel">
+                      <div class="actions-title-shape"></div>
+                      <div class="actions-subtitle-shape"></div>
+                      <div class="action-shape primary"></div>
+                      <div class="action-shape"></div>
+                      <div class="action-shape"></div>
+                      <div class="action-shape"></div>
+                      <div class="action-shape"></div>
+                      <div class="action-shape dark"></div>
+                    </div>
+                  </div>
+
+                  <div class="abstract-bottom-grid">
+                    <div class="abstract-totals-panel">
+                      <div class="total-line"></div>
+                      <div class="total-line medium"></div>
+                      <div class="total-line small"></div>
+                    </div>
+                    <div class="abstract-pay-panel">
+                      <div class="pay-title-shape"></div>
+                      <div class="pay-buttons">
+                        <div class="pay-mini-btn"></div>
+                        <div class="pay-main-btn"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mockup-badge">Diseño visual inspirado en Comercia POS</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="que-es">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Qué es Comercia POS</span>
+            <h2>Un sistema punto de venta moderno, claro y confiable</h2>
+            <p>
+              Comercia POS está diseñado para ayudar a negocios a controlar sus ventas, inventario y
+              operaciones diarias de forma sencilla y profesional. Está desarrollado con tecnología
+              optimizada para Windows y pensado para operar con rapidez y estabilidad.
+            </p>
+          </div>
+
+          <div class="info-panel reveal">
+            <div class="info-panel-text">
+              <p>
+                Comercia POS ofrece una interfaz clara, fácil de usar y altamente eficiente, permitiendo a los negocios operar con mayor rapidez y control total.
+              </p>
+            </div>
+            <div class="info-panel-side">
+              <div class="feature-pill">Rápido</div>
+              <div class="feature-pill">Confiable</div>
+              <div class="feature-pill">Profesional</div>
+              <div class="feature-pill">Fácil de usar</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="ideal-para">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Ideal para</span>
+            <h2>Hecho para negocios que necesitan control y velocidad</h2>
+          </div>
+
+          <div class="grid cards-grid reveal">
+            <article class="card">Abarrotes</article>
+            <article class="card">Tiendas de conveniencia</article>
+            <article class="card">Papelerías</article>
+            <article class="card">Farmacias</article>
+            <article class="card">Ferreterías</article>
+            <article class="card">Tiendas de ropa</article>
+            <article class="card">Refaccionarias</article>
+            <article class="card">Negocios pequeños y medianos</article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="caracteristicas">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Características principales</span>
+            <h2>Funciones clave para operar con control y seguridad</h2>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <h3>Control completo de ventas</h3>
+              <p>Registra ventas de forma rápida, con cálculo automático de totales, cambios y métodos de pago.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Inventario en tiempo real</h3>
+              <p>El sistema actualiza automáticamente el inventario con cada venta, evitando pérdidas y mejorando el control.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Control de caja profesional</h3>
+              <p>Incluye Corte X, Corte Z, movimientos de caja e historial completo de operaciones.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Sistema rápido y estable</h3>
+              <p>Optimizado para funcionar sin retrasos, incluso en equipos modestos.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Funciona sin internet</h3>
+              <p>Toda la operación es local, lo que garantiza continuidad sin depender de conexión.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Sistema multi-caja</h3>
+              <p>Permite trabajar con servidor y múltiples cajas conectadas en red local.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Respaldo automático</h3>
+              <p>Protege la información del negocio mediante copias de seguridad automáticas.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Interfaz moderna</h3>
+              <p>Diseñada para que cualquier persona pueda usar el sistema sin experiencia técnica.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Historial completo</h3>
+              <p>Consulta ventas, movimientos y operación del sistema cuando lo necesites.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="planes">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Planes y licencias</span>
+            <h2>Elige cómo comenzar con Comercia POS</h2>
+            <p>Prueba primero o registra tu compra para recibir activación y serial oficial.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="pricing-card reveal">
+              <span class="pricing-badge">Prueba</span>
+              <h3>30 días gratis</h3>
+              <div class="pricing-price">Sin costo</div>
+              <ul class="clean-list pricing-list">
+                <li>Descarga del instalador</li>
+                <li>Evaluación sin compromiso</li>
+                <li>Registro por correo</li>
+                <li>Conoce el sistema completo</li>
+              </ul>
+              <button class="btn btn-secondary open-register-modal" type="button">Descargar prueba</button>
+            </article>
+
+            <article class="pricing-card pricing-card-featured reveal">
+              <span class="pricing-badge pricing-badge-hot">Profesional</span>
+              <h3>Licencia Comercia POS</h3>
+              <div class="pricing-price">Compra directa</div>
+              <ul class="clean-list pricing-list">
+                <li>Licencia profesional permanente</li>
+                <li>Activación oficial</li>
+                <li>Actualizaciones del sistema v-2.0.0</li>
+                <li>Soporte técnico durante vigencia</li>
+              </ul>
+              <button class="btn btn-primary open-buy-modal" type="button">Registrar compra</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="pagos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Formas de pago</span>
+            <h2>Cobra y registra compras de forma profesional</h2>
+            <p>Ofrece transferencia bancaria o pago con tarjeta. Después registras la compra y te llega por correo.</p>
+          </div>
+
+          <div class="payment-grid">
+            <article class="payment-card reveal">
+              <div class="payment-icon">🏦</div>
+              <h3>Transferencia BBVA</h3>
+              <p>Comparte estos datos con tu cliente para pago directo por transferencia.</p>
+              <div class="bank-box payment-info-box" data-payment-scope="landing">
+                <div><strong>Banco:</strong> <span data-payment-field="bankName">Cargando...</span></div>
+                <div><strong>Beneficiario:</strong> <span data-payment-field="beneficiary">Protegido</span></div>
+                <div><strong>Cuenta:</strong> <span class="sensitive-value" data-payment-field="accountMasked">••• ••• ••••</span></div>
+                <div><strong>CLABE:</strong> <span class="sensitive-value" data-payment-field="clabeMasked">••• ••• ••••••••••••</span></div>
+                <button class="btn btn-secondary sensitive-toggle" type="button" data-payment-reveal="true" data-label-show="Mostrar datos bancarios" data-label-hide="Ocultar datos bancarios">Mostrar datos bancarios</button>
+              </div>
+              <button class="btn btn-secondary open-buy-modal" type="button">Ya pagué por transferencia</button>
+            </article>
+
+            <article class="payment-card reveal">
+              <div class="payment-icon">💳</div>
+              <h3>Pago con tarjeta</h3>
+              <p>Usa un checkout de pago para cobrar con tarjeta y después registrar la orden de compra.</p>
+              <a href="#" target="_blank" rel="noopener" class="btn btn-primary" data-payment-link="card">Pagar con tarjeta</a>
+            </article>
+
+            <article class="payment-card reveal">
+              <div class="payment-icon">📩</div>
+              <h3>Registro de compra</h3>
+              <p>Cada compra queda registrada y se envía automáticamente a tu correo para seguimiento.</p>
+              <button class="btn btn-secondary open-buy-modal" type="button">Registrar compra</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="requisitos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Requisitos del sistema</span>
+            <h2>Preparado para equipos Windows</h2>
+          </div>
+
+          <div class="requirements-grid">
+            <article class="requirement-card reveal">
+              <h3>Sistema operativo</h3>
+              <p>Windows 10 o superior</p>
+            </article>
+
+            <article class="requirement-card reveal">
+              <h3>Requisitos mínimos</h3>
+              <ul class="clean-list">
+                <li>4 GB de RAM</li>
+                <li>10 GB de espacio disponible</li>
+                <li>Procesador Intel o AMD</li>
+              </ul>
+            </article>
+
+            <article class="requirement-card reveal">
+              <h3>Recomendado</h3>
+              <ul class="clean-list">
+                <li>8 GB de RAM</li>
+                <li>Disco SSD</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="instalacion">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Guía de instalación</span>
+            <h2>Proceso simple y profesional</h2>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card reveal">
+              <span class="step-number">01</span>
+              <h3>Descargar instalador</h3>
+              <p>Descarga el archivo desde la página oficial o después del registro de prueba.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-number">02</span>
+              <h3>Ejecutar</h3>
+              <p>Haz doble clic en el instalador y acepta los permisos de Windows.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-number">03</span>
+              <h3>Asistente</h3>
+              <p>Presiona Siguiente, Instalar y Finalizar para completar el proceso.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-number">04</span>
+              <h3>Abrir el sistema</h3>
+              <p>Abre Comercia POS desde el Escritorio o el Menú Inicio.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-number">05</span>
+              <h3>Activación</h3>
+              <p>Recibe tu serial y completa la activación oficial del sistema.</p>
+            </article>
+            <article class="step-card reveal">
+              <span class="step-number">06</span>
+              <h3>Comenzar a vender</h3>
+              <p>Configura usuarios, caja y datos del negocio para empezar a operar.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="beneficios">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-tag">Beneficios</span>
+            <h2>Más orden, más control y mejor operación diaria</h2>
+          </div>
+
+          <div class="benefits-grid reveal">
+            <div class="benefit-item">Mejora el control del negocio</div>
+            <div class="benefit-item">Reduce errores manuales</div>
+            <div class="benefit-item">Aumenta la velocidad de ventas</div>
+            <div class="benefit-item">Protege la información</div>
+            <div class="benefit-item">Facilita la administración</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="soporte">
+        <div class="container">
+          <div class="support-banner reveal">
+            <div>
+              <span class="section-tag">Soporte y actualizaciones</span>
+              <h2>Respaldo técnico para tu operación</h2>
+              <p>Comercia POS incluye soporte técnico y actualizaciones durante la vigencia de la licencia.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="facebook">
+        <div class="container">
+          <div class="community-card reveal">
+            <div class="community-content">
+              <span class="section-tag">Grupo de Facebook</span>
+              <h2>Una comunidad para aprender, compartir y recibir soporte</h2>
+              <p>
+                Este grupo es un espacio creado para todos los que usan o están interesados en Comercia.
+                Aquí no solo encontrarás soporte, también es un lugar para aprender, compartir y crecer juntos.
+              </p>
+            </div>
+            <div class="community-actions">
+              <a href="https://www.facebook.com/groups/comerciadesarrollos/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Ir al grupo oficial
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section final-cta" id="cta-final">
+        <div class="container">
+          <div class="final-cta-box reveal">
+            <span class="section-tag section-tag-light">Comercia POS</span>
+            <h2>Control total para tu negocio</h2>
+            <p>Sistema profesional, confiable y diseñado para el crecimiento de tu empresa.</p>
+            <div class="hero-actions center">
+              <button class="btn btn-light open-register-modal" type="button">Descargar prueba</button>
+              <button class="btn btn-outline-light open-buy-modal" type="button">Registrar compra</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div>
+          <strong>COMERCIA POS</strong>
+          <p>Sistema punto de venta moderno, rápido y confiable.</p>
+        </div>
+        <div>
+          <p>© 2026 Comercia POS. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL DESCARGA -->
+  <div class="modal-overlay" id="registerModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Cerrar">×</button>
+
+      <div class="modal-header">
+        <span class="section-tag">Registro de descarga</span>
+        <h3>Regístrate para descargar Comercia POS</h3>
+        <p>Déjanos tus datos y podrás descargar el instalador. El serial de instalación se enviará posteriormente a tu correo.</p>
+      </div>
+
+      <form
+        id="downloadForm"
+        class="register-form"
+        name="registro-descarga"
+        method="POST"
+        data-netlify="true"
+      >
+        <input type="hidden" name="form-name" value="registro-descarga">
+        <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off">
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="Nombre" required />
+          </div>
+
+          <div class="form-group">
+            <label for="negocio">Nombre del negocio</label>
+            <input type="text" id="negocio" name="Negocio" required />
+          </div>
+
+          <div class="form-group full">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="Correo" required />
+          </div>
+
+          <div class="form-group">
+            <label for="giro">Giro del negocio</label>
+            <input type="text" id="giro" name="Giro del negocio" required />
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Teléfono o WhatsApp <span>(opcional)</span></label>
+            <input type="text" id="telefono" name="Telefono" inputmode="tel" />
+          </div>
+        </div>
+
+        <div class="form-note">
+          Al registrarte, aceptas que podamos contactarte para enviarte información, soporte y tu serial de instalación.
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary form-submit-btn">Registrarme y continuar</button>
+        </div>
+      </form>
+
+      <div class="download-success" id="downloadSuccess">
+        <div class="success-badge">Registro completado</div>
+        <h3>Tu descarga está lista</h3>
+        <p>
+          Gracias por registrarte. Ya puedes descargar el instalador de Comercia POS.
+          Tu registro quedó guardado correctamente y ya puedes descargar el instalador.
+        </p>
+
+        <a href="https://uploads.strikinglycdn.com/files/ddf35878-18dd-4d16-94d7-da8a697b49a2/ComerciaPOS_Setup_2.0.0.0.zip?t=1775182522&id=4385644"
+           class="btn btn-primary"
+           target="_blank"
+           rel="noopener">
+           Descargar ComerciaPOS_Setup.zip
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL COMPRA -->
+  <div class="modal-overlay" id="buyModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeBuyModal" aria-label="Cerrar">×</button>
+
+      <div class="modal-header">
+        <span class="section-tag">Registro de compra</span>
+        <h3>Registrar compra de Comercia POS</h3>
+        <p>Déjanos los datos del comprador para procesar la licencia, validar el pago y enviarte tu serial de activación.</p>
+      </div>
+
+      <div class="payment-inline-box payment-info-box" data-payment-scope="modal">
+        <div class="inline-bank-title">Transferencia bancaria</div>
+        <div class="inline-bank-grid">
+          <div><strong>Banco:</strong> <span data-payment-field="bankName">Cargando...</span></div>
+          <div><strong>Cuenta:</strong> <span class="sensitive-value" data-payment-field="accountMasked">••• ••• ••••</span></div>
+          <div><strong>CLABE:</strong> <span class="sensitive-value" data-payment-field="clabeMasked">••• ••• ••••••••••••</span></div>
+        </div>
+        <div class="inline-bank-actions">
+          <button class="btn btn-secondary sensitive-toggle" type="button" data-payment-reveal="true" data-label-show="Mostrar datos bancarios" data-label-hide="Ocultar datos bancarios">Mostrar datos bancarios</button>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary inline-pay-link" data-payment-link="card">Pagar con tarjeta</a>
+        </div>
+      </div>
+
+      <form
+        id="buyForm"
+        class="register-form"
+        name="registro-compra"
+        method="POST"
+        data-netlify="true"
+      >
+        <input type="hidden" name="form-name" value="registro-compra">
+        <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off">
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="buyNombre">Nombre completo</label>
+            <input type="text" id="buyNombre" name="Nombre del comprador" required />
+          </div>
+
+          <div class="form-group">
+            <label for="buyNegocio">Nombre del negocio</label>
+            <input type="text" id="buyNegocio" name="Negocio" required />
+          </div>
+
+          <div class="form-group full">
+            <label for="buyCorreo">Correo electrónico</label>
+            <input type="email" id="buyCorreo" name="Correo" required />
+          </div>
+
+          <div class="form-group">
+            <label for="buyGiro">Giro del negocio</label>
+            <input type="text" id="buyGiro" name="Giro del negocio" required />
+          </div>
+
+          <div class="form-group">
+            <label for="buyTelefono">Teléfono o WhatsApp</label>
+            <input type="text" id="buyTelefono" name="Telefono" inputmode="tel" required />
+          </div>
+
+          <div class="form-group">
+            <label for="buyPlan">Tipo de compra</label>
+            <select id="buyPlan" name="Tipo de compra" required class="form-select">
+              <option value="">Selecciona una opción</option>
+              <option value="Licencia nueva">Licencia nueva</option>
+              <option value="Renovación">Renovación</option>
+              <option value="Licencia adicional">Licencia adicional</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="buyMetodo">Método de pago</label>
+            <select id="buyMetodo" name="Metodo de pago" required class="form-select">
+              <option value="">Selecciona una opción</option>
+              <option value="Transferencia BBVA">Transferencia BBVA</option>
+              <option value="Tarjeta">Tarjeta</option>
+              <option value="SPEI">SPEI</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="buyReferencia">Referencia de pago</label>
+            <input type="text" id="buyReferencia" name="Referencia de pago" placeholder="Ej. folio, número de operación o comprobante" />
+          </div>
+
+          <div class="form-group full">
+            <label for="buyNotas">Notas adicionales <span>(opcional)</span></label>
+            <textarea id="buyNotas" name="Notas" rows="4" class="form-textarea" placeholder="Escribe aquí cualquier detalle importante de la compra"></textarea>
+          </div>
+        </div>
+
+        <div class="form-note">
+          Al registrar tu compra, nos autorizas a contactarte para validar el pago y enviarte tu licencia o serial de activación.
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary form-submit-btn">Enviar registro de compra</button>
+        </div>
+      </form>
+
+      <div class="download-success" id="buySuccess">
+        <div class="success-badge">Compra registrada</div>
+        <h3>Hemos recibido tu solicitud</h3>
+        <p>
+          Gracias. Revisaremos tu información y te contactaremos para validar el pago y enviarte tu serial de activación.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL LOGIN / REGISTRO -->
+  <div class="modal-overlay" id="loginModal">
+    <div class="modal-box modal-box-compact auth-modal-box">
+      <button class="modal-close" id="closeLoginModal" aria-label="Cerrar">×</button>
+
+      <div class="modal-header">
+        <span class="section-tag">Acceso clientes</span>
+        <h3>Tu cuenta Comercia POS</h3>
+        <p>Crea tu cuenta con tu serial de activación, accede con usuario y contraseña y sube tus respaldos desde tu panel privado.</p>
+      </div>
+
+      <div class="auth-tabs" role="tablist" aria-label="Acceso de clientes">
+        <button class="auth-tab active" type="button" data-auth-tab="login">Iniciar sesión</button>
+        <button class="auth-tab" type="button" data-auth-tab="register">Crear cuenta</button>
+      </div>
+
+      <div class="auth-panel active" id="authLoginPanel">
+        <form id="loginForm" class="register-form" novalidate>
+          <div class="form-grid single-column-grid">
+            <div class="form-group full">
+              <label for="loginUsuario">Usuario o correo</label>
+              <input type="text" id="loginUsuario" name="identifier" autocomplete="username" required />
+            </div>
+
+            <div class="form-group full">
+              <label for="loginPassword">Contraseña</label>
+              <input type="password" id="loginPassword" name="password" autocomplete="current-password" required />
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary form-submit-btn">Entrar</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="auth-panel" id="authRegisterPanel">
+        <form id="accountForm" class="register-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="accountEmail">Correo electrónico</label>
+              <input type="email" id="accountEmail" name="email" autocomplete="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="accountUsername">Usuario</label>
+              <input type="text" id="accountUsername" name="username" autocomplete="username" minlength="4" required />
+            </div>
+
+            <div class="form-group full">
+              <label for="accountSerial">Serial de activación</label>
+              <input type="text" id="accountSerial" name="serial" autocomplete="off" required />
+            </div>
+
+            <div class="form-group full">
+              <label for="accountPassword">Contraseña</label>
+              <input type="password" id="accountPassword" name="password" autocomplete="new-password" minlength="8" required />
+            </div>
+          </div>
+
+          <div class="form-note">
+            El serial se valida en el servidor. Si es correcto y no ha sido usado, tu cuenta se crea y podrás entrar a tu panel.
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary form-submit-btn">Crear cuenta</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="auth-status" id="authStatus"></div>
+    </div>
+  </div>
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>
